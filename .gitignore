@@ -1,0 +1,15 @@
+# Entorno virtual
+airflow_env/
+
+# Airflow local
+airflow_home/
+airflow.db
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+
